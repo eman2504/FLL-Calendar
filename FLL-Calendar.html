@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -5,93 +6,347 @@
 <title>تقويم مشروع تطوير مكتبة كلية الحقوق</title>
 <meta name="claude:search" content="تقويم ملون لشهور مكافآت قطاع الفهرسة من سبتمبر 2024 إلى ديسمبر 2027. كل شهر له لونه الثابت على مستوى الأربعة سنوات، وأيام التقاطع بين شهور تظهر بلونين، ويوم تقفيل الشهر المالي عليه علامة على شكل نقطة، مع الوضع في الاعتبار أن التوقيت الافتراضي لتقفيل الشهور ماليًا من 13 الشهر السابق إلى 14 الشهر الحالي.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
 <style>
-:root{--bg:#faf8f5;--card:#fff;--tx:#2a2622;--mut:#8a8178;--ac:#0f766e;--bd:#e5dfd6;--s:70%;--l:82%;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161412;--card:#201d1a;--tx:#efeae3;--mut:#9a9186;--ac:#5eead4;--bd:#38332e;--s:45%;--l:30%}}
-:root[data-theme="dark"]{--bg:#161412;--card:#201d1a;--tx:#efeae3;--mut:#9a9186;--ac:#5eead4;--bd:#38332e;--s:45%;--l:30%}
+:root{
+--bg:#faf8f5;
+--card:#fff;
+--tx:#2a2622;
+--mut:#8a8178;
+--ac:#0f766e;
+--bd:#e5dfd6;
+--s:70%;
+--l:82%;
+box-sizing:border-box;
+padding-top:env(safe-area-inset-top,0px);
+padding-bottom:env(safe-area-inset-bottom,0px)
+}
+
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]){
+--bg:#161412;
+--card:#201d1a;
+--tx:#efeae3;
+--mut:#9a9186;
+--ac:#5eead4;
+--bd:#38332e;
+--s:45%;
+--l:30%
+}
+}
+
+:root[data-theme="dark"]{
+--bg:#161412;
+--card:#201d1a;
+--tx:#efeae3;
+--mut:#9a9186;
+--ac:#5eead4;
+--bd:#38332e;
+--s:45%;
+--l:30%
+}
+
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:"Segoe UI",Tahoma,Arial,sans-serif;padding:16px}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--tx);
+font-family:"Segoe UI",Tahoma,Arial,sans-serif;
+padding:16px
+}
+
 h1{font-size:1.3rem;margin:4px 0 2px}
-.sub{color:var(--mut);font-size:.88rem;margin:0 0 12px;max-width:900px}
-.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
-.tabs button{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:7px 16px;border-radius:20px;font:inherit;cursor:pointer}
-.tabs button.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
-.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px;max-width:1100px;margin-bottom:18px}
-.chip{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:10px;font-size:.82rem;background:var(--card);border:1px solid var(--bd)}
+
+.sub{
+color:var(--mut);
+font-size:.88rem;
+margin:0 0 12px;
+max-width:900px
+}
+
+.tabs{
+display:flex;
+gap:8px;
+margin-bottom:14px;
+flex-wrap:wrap;
+justify-content:center
+}
+
+.tabs button{
+border:1px solid var(--bd);
+background:var(--card);
+color:var(--tx);
+padding:7px 16px;
+border-radius:20px;
+font:inherit;
+cursor:pointer
+}
+
+.tabs button.on{
+background:var(--ac);
+color:var(--bg);
+border-color:var(--ac)
+}
+
+/* قائمة الشهور - تمركز في منتصف الصفحة */
+.list{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+gap:6px;
+max-width:1100px;
+margin:0 auto 18px
+}
+
+.chip{
+display:flex;
+align-items:center;
+gap:8px;
+padding:6px 10px;
+border-radius:10px;
+font-size:.82rem;
+background:var(--card);
+border:1px solid var(--bd)
+}
+
 .chip.cur{border:2px solid var(--ac)}
-.sw{width:14px;height:14px;border-radius:4px;flex:none}
-.chip span{color:var(--mut);font-size:.76rem;display:block}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;max-width:1100px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px}
+
+.chip span{
+color:var(--mut);
+font-size:.76rem;
+display:block
+}
+
+.sw{
+width:14px;
+height:14px;
+border-radius:4px;
+flex:none
+}
+
+/* التقويم - تمركز في منتصف الصفحة */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+gap:14px;
+max-width:1100px;
+margin-inline:auto
+}
+
+.card{
+background:var(--card);
+border:1px solid var(--bd);
+border-radius:14px;
+padding:12px
+}
+
 .card b{display:block;margin-bottom:8px}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;font-size:.8rem}
+
+.cal{
+display:grid;
+grid-template-columns:repeat(7,1fr);
+gap:3px;
+text-align:center;
+font-size:.8rem
+}
+
 .dn{color:var(--mut);font-size:.68rem}
-.d{position:relative;padding:7px 0;border-radius:6px;color:var(--tx)}
+
+.d{
+position:relative;
+padding:7px 0;
+border-radius:6px;
+color:var(--tx)
+}
+
 .d.w{opacity:.6}
 .d.n{background:transparent;color:var(--mut)}
-.d.e::after{content:"";position:absolute;top:3px;inset-inline-end:3px;width:6px;height:6px;border-radius:50%;background:var(--tx)}
-.d.t{outline:2.5px solid var(--ac);font-weight:700;opacity:1}
-.note{color:var(--mut);font-size:.8rem;margin-top:14px}
+
+.d.e::after{
+content:"";
+position:absolute;
+top:3px;
+inset-inline-end:3px;
+width:6px;
+height:6px;
+border-radius:50%;
+background:var(--tx)
+}
+
+.d.t{
+outline:2.5px solid var(--ac);
+font-weight:700;
+opacity:1
+}
+
+.note{
+color:var(--mut);
+font-size:.8rem;
+margin-top:14px;
+text-align:center
+}
+
+/* ضبط العرض على الموبايل */
+@media(max-width:600px){
+body{padding:12px}
+.grid{grid-template-columns:1fr}
+.list{grid-template-columns:1fr}
+}
 </style>
 </head>
+
 <body>
+
 <h1>تقويم مشروع تطوير مكتبة كلية الحقوق</h1>
-<p class="sub">تقويم ملون لشهور مكافآت قطاع الفهرسة من سبتمبر 2024 إلى ديسمبر 2027. كل شهر له لونه الثابت على مستوى الأربعة سنوات، وأيام التقاطع بين شهور تظهر بلونين، ويوم تقفيل الشهر المالي عليه علامة على شكل نقطة، مع الوضع في الاعتبار أن التوقيت الافتراضي لتقفيل الشهور ماليًا من 13 الشهر السابق إلى 14 الشهر الحالي.</p>
+
+<p class="sub">
+تقويم ملون لشهور مكافآت قطاع الفهرسة من سبتمبر 2024 إلى ديسمبر 2027. كل شهر له لونه الثابت على مستوى الأربعة سنوات، وأيام التقاطع بين شهور تظهر بلونين، ويوم تقفيل الشهر المالي عليه علامة على شكل نقطة، مع الوضع في الاعتبار أن التوقيت الافتراضي لتقفيل الشهور ماليًا من 13 الشهر السابق إلى 14 الشهر الحالي.
+</p>
+
 <div class="tabs" id="tabs"></div>
 <div class="list" id="list"></div>
 <div class="grid" id="grid"></div>
-<p class="note">الأيام بالألوان الباهتة = الجمعة والسبت. الإطار الملون = اليوم.</p>
+
+<p class="note">
+الأيام بالألوان الباهتة = الجمعة والسبت. الإطار الملون = اليوم.
+</p>
+
 <script>
 var M=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
 var D=["سبت","أحد","اثنين","ثلاثاء","أربعاء","خميس","جمعة"];
 var H=[210,330,120,30,270,0,180,60,300,150,240,90];
 var PER=[];
-function add(Y,rm,sm,sd,ed){var sy=sm>rm?Y-1:Y;PER.push({Y:Y,rm:rm,s:new Date(sy,sm-1,sd),e:new Date(Y,rm-1,ed)})}
+
+function add(Y,rm,sm,sd,ed){
+var sy=sm>rm?Y-1:Y;
+PER.push({
+Y:Y,
+rm:rm,
+s:new Date(sy,sm-1,sd),
+e:new Date(Y,rm-1,ed)
+});
+}
+
 // [شهر القبض, شهر البداية, يوم البداية, يوم النهاية]
 var DATA={
 2024:[[9,9,1,24],[10,9,25,25],[11,10,25,13],[12,11,14,13]],
 2025:[[1,12,14,13],[2,1,14,12],[3,2,13,13],[4,3,14,13],[5,4,14,13],[6,5,14,13],[7,6,14,13],[8,7,14,13],[9,8,14,13],[10,9,14,13],[11,10,14,13],[12,11,14,11]],
 2026:[[1,12,12,13],[2,1,14,12],[3,2,13,11],[4,3,12,8],[5,4,9,13],[6,5,13,14],[7,6,13,14],[8,7,13,11],[9,8,12,11],[10,9,12,10],[11,10,11,12],[12,11,13,11]]
 };
-for(var y in DATA)DATA[y].forEach(function(r){add(+y,r[0],r[1],r[2],r[3])});
-for(var rm=1;rm<=12;rm++)add(2027,rm,rm==1?12:rm-1,13,14);
-function col(rm){return "hsl("+H[rm-1]+" var(--s) var(--l))"}
-var today=new Date();today.setHours(0,0,0,0);
+
+for(var y in DATA){
+DATA[y].forEach(function(r){
+add(+y,r[0],r[1],r[2],r[3]);
+});
+}
+
+for(var rm=1;rm<=12;rm++)
+add(2027,rm,rm==1?12:rm-1,13,14);
+
+function col(rm){
+return "hsl("+H[rm-1]+" var(--s) var(--l))";
+}
+
+var today=new Date();
+today.setHours(0,0,0,0);
+
 var years=[2024,2025,2026,2027];
 var cy=years.indexOf(today.getFullYear())<0?2026:today.getFullYear();
-function fmt(d){return d.getDate()+" "+M[d.getMonth()]}
-function render(Y){
-  var t=document.getElementById("tabs");t.innerHTML="";
-  years.forEach(function(v){var b=document.createElement("button");b.textContent=v;if(v===Y)b.className="on";b.onclick=function(){render(v)};t.appendChild(b)});
-  var L=document.getElementById("list");L.innerHTML="";
-  PER.filter(function(p){return p.Y===Y}).forEach(function(p){
-    var c=document.createElement("div");c.className="chip"+(today>=p.s&&today<=p.e?" cur":"");
-    c.innerHTML='<i class="sw" style="background:'+col(p.rm)+'"></i><div>شهر '+M[p.rm-1]+'<span>'+fmt(p.s)+" ← "+fmt(p.e)+"</span></div>";
-    L.appendChild(c)});
-  var G=document.getElementById("grid");G.innerHTML="";
-  for(var m=0;m<12;m++){
-    var n=new Date(Y,m+1,0).getDate(),cells="",any=false;
-    D.forEach(function(x){cells+='<div class="dn">'+x+'</div>'});
-    for(var i=0;i<(new Date(Y,m,1).getDay()+1)%7;i++)cells+="<div></div>";
-    for(var k=1;k<=n;k++){
-      var d=new Date(Y,m,k),w=d.getDay(),ps=PER.filter(function(p){return d>=p.s&&d<=p.e});
-      var cls="d"+(w===5||w===6?" w":"")+(d.getTime()===today.getTime()?" t":"");
-      var st="";
-      if(ps.length){any=true;
-        st=ps.length===1?"background:"+col(ps[0].rm):"background:linear-gradient(135deg,"+col(ps[0].rm)+" 50%,"+col(ps[1].rm)+" 50%)";
-        if(ps.some(function(p){return p.e.getTime()===d.getTime()}))cls+=" e";
-      }else cls+=" n";
-      cells+='<div class="'+cls+'" style="'+st+'">'+k+"</div>";
-    }
-    if(!any)continue;
-    var card=document.createElement("div");card.className="card";
-    card.innerHTML="<b>"+M[m]+" "+Y+'</b><div class="cal">'+cells+"</div>";
-    G.appendChild(card);
-  }
+
+function fmt(d){
+return d.getDate()+" "+M[d.getMonth()];
 }
+
+function render(Y){
+
+var t=document.getElementById("tabs");
+t.innerHTML="";
+
+years.forEach(function(v){
+var b=document.createElement("button");
+b.textContent=v;
+if(v===Y)b.className="on";
+b.onclick=function(){render(v)};
+t.appendChild(b);
+});
+
+var L=document.getElementById("list");
+L.innerHTML="";
+
+PER.filter(function(p){return p.Y===Y}).forEach(function(p){
+
+var c=document.createElement("div");
+c.className="chip"+(today>=p.s&&today<=p.e?" cur":"");
+
+c.innerHTML=
+'<i class="sw" style="background:'+col(p.rm)+'"></i><div>شهر '+
+M[p.rm-1]+'<span>'+fmt(p.s)+" ← "+fmt(p.e)+'</span></div>';
+
+L.appendChild(c);
+});
+
+var G=document.getElementById("grid");
+G.innerHTML="";
+
+for(var m=0;m<12;m++){
+
+var n=new Date(Y,m+1,0).getDate();
+var cells="",any=false;
+
+D.forEach(function(x){
+cells+='<div class="dn">'+x+'</div>';
+});
+
+for(var i=0;i<(new Date(Y,m,1).getDay()+1)%7;i++)
+cells+="<div></div>";
+
+for(var k=1;k<=n;k++){
+
+var d=new Date(Y,m,k);
+var w=d.getDay();
+
+var ps=PER.filter(function(p){
+return d>=p.s&&d<=p.e;
+});
+
+var cls="d"+(w===5||w===6?" w":"")+
+(d.getTime()===today.getTime()?" t":"");
+
+var st="";
+
+if(ps.length){
+any=true;
+
+st=ps.length===1
+?"background:"+col(ps[0].rm)
+:"background:linear-gradient(135deg,"+col(ps[0].rm)+" 50%,"+col(ps[1].rm)+" 50%)";
+
+if(ps.some(function(p){
+return p.e.getTime()===d.getTime();
+}))cls+=" e";
+
+}else{
+cls+=" n";
+}
+
+cells+='<div class="'+cls+'" style="'+st+'">'+k+"</div>";
+}
+
+if(!any)continue;
+
+var card=document.createElement("div");
+card.className="card";
+
+card.innerHTML="<b>"+M[m]+" "+Y+
+'</b><div class="cal">'+cells+"</div>";
+
+G.appendChild(card);
+}
+}
+
 render(cy);
 </script>
+
 </body>
 </html>
